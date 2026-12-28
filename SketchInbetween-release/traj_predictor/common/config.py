@@ -1,0 +1,10 @@
+# Adapted for standalone SketchInbetween inference. See NOTICE.
+IMAGE_H: int = 480
+IMAGE_W: int = 832
+N_FRAMES: int = 49
+TIME_DENOM: int = N_FRAMES - 1
+DEFAULT_NUM_POINTS: int = 32
+DEFAULT_TOP_K_REGIONS: int = 5
+DEFAULT_CANDIDATE_DILATE: int = 12
+DEFAULT_QUERY_NEIGHBOR_RADIUS: int = 4
+DEFAULT_GLOBAL_FALLBACK: bool = True
