@@ -1,9 +1,4 @@
-# SketchInbetween
-
-<p align="center">
-  <strong>Learning Motion Correspondence for Generative Line-Art In-between</strong><br>
-  Two sketches. A world of motion.
-</p>
+# SketchIn-between: Learning Motion Correspondence for Generative Line-Art In-between
 
 <p align="center">
   <a href="https://yinhan-zhang.github.io/sketchinbetween/">🌐 Project website</a> ·
@@ -11,11 +6,6 @@
   <a href="https://github.com/YinHan-Zhang/sketchinbetween">🐙 GitHub</a>
 </p>
 
-## Demo
-
-<p align="center">
-  <strong>Project demo · 4 minutes</strong>
-</p>
 
 https://github.com/user-attachments/assets/1e6dc66b-d976-42f7-9fcc-8baa42f3fdfc
 
@@ -31,8 +21,7 @@ SketchInbetween generates a line-art sequence from a first and a last drawing. I
 
 - **Endpoint-guided interpolation:** generate a 46-frame sequence from two 832 × 480 sketches.
 - **Intermediate guidance:** provide optional keyframes at indices 1–44.
-- **Dense or sparse attention:** choose the generation path with `--attention`.
-- **Reproducible outputs:** save individual frames, an MP4 preview, and run metadata.
+- **Dense or Motion Sparse Attention:** choose the generation path with `--attention`.
 
 ## Requirements
 
