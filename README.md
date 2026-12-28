@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://yinhan-zhang.github.io/sketchinbetween/">🌐 Project website</a> ·
   <a href="https://huggingface.co/SketchInbetween/SketchInbetween/tree/main">🤗 Model weights</a> ·
-  <a href="https://github.com/YinHan-Zhang/sketchinbetween">🐙 GitHub</a>
+  <a href="https://github.com/YinHan-Zhang/SketchIn-between">🐙 GitHub</a>
 </p>
 
 

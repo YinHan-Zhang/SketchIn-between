@@ -56,3 +56,5 @@ dialog{background:#fff;color:var(--text);border-color:#dce1e8}dialog::backdrop{b
 .paper-placeholder{font-size:13px;color:#969ba4;white-space:nowrap;cursor:default}
 .footer .paper-placeholder{font-size:12px}
 @media(max-width:1200px){nav .paper-placeholder{display:none}}
+
+.paper-placeholder{font-size:13px;color:#969ba4;white-space:nowrap;cursor:default}.footer .paper-placeholder{font-size:12px}@media(max-width:1200px){nav .paper-placeholder{display:none}}
