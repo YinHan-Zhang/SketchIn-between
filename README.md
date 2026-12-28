@@ -6,17 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="#demo">Demo</a> ·
-  <a href="#framework">Framework</a> ·
-  <a href="https://yinhan-zhang.github.io/sketchinbetween/">Project website</a> ·
-  <a href="https://huggingface.co/SketchInbetween/SketchInbetween/tree/main">Model weights</a> ·
-  <a href="https://github.com/YinHan-Zhang/sketchinbetween">GitHub</a>
-</p>
-
-<p align="center">
-  <a href="https://yinhan-zhang.github.io/sketchinbetween/">
-    <img src="https://yinhan-zhang.github.io/sketchinbetween/assets/show/case18/poster.webp" alt="SketchInbetween line-art interpolation preview" width="760">
-  </a>
+  <a href="https://yinhan-zhang.github.io/sketchinbetween/">🌐 Project website</a> ·
+  <a href="https://huggingface.co/SketchInbetween/SketchInbetween/tree/main">🤗 Model weights</a> ·
+  <a href="https://github.com/YinHan-Zhang/sketchinbetween">🐙 GitHub</a>
 </p>
 
 ## Demo
@@ -27,17 +19,11 @@
 
 https://github.com/user-attachments/assets/1e6dc66b-d976-42f7-9fcc-8baa42f3fdfc
 
-<p align="center"><a href="assets/demo_video_github.mp4">Download the compressed H.264 video · 9.7 MB</a></p>
-
 ## Framework
 
 <p align="center">
-  <a href="assets/framework.pdf">
-    <img src="assets/framework_preview.png" alt="SketchInbetween joint bidirectional training framework, trajectory predictor, feature transport, and sparse motion attention" width="100%">
-  </a>
+  <img src="assets/framework_preview.png" alt="SketchInbetween joint bidirectional training framework, trajectory predictor, feature transport, and sparse motion attention" width="100%">
 </p>
-
-<p align="center"><a href="assets/framework.pdf">View the full-resolution framework PDF</a></p>
 
 SketchInbetween generates a line-art sequence from a first and a last drawing. It predicts motion correspondences between the endpoints, transports endpoint features along the predicted trajectories, and uses trajectory-guided attention to generate the in-between frames.
 
@@ -116,7 +102,3 @@ python infer.py \
 Add one or more intermediate observations with `--keyframe INDEX=PATH`. For example, `--keyframe 22=middle.png` uses `middle.png` at frame 22. Use `--attention sparse` to enable sparse attention, `--prompt "..."` to provide an optional motion description, or `--seed 123` to choose a different seed.
 
 Each run writes 46 PNGs to `result/frames/`, a 12 FPS `result/preview.mp4`, and a `result/run.json` record. Frames 0 and 45 are restored from the supplied endpoint images.
-
-## Citation
-
-For the project overview, interactive results, method, and experiments, visit the [project website](https://yinhan-zhang.github.io/sketchinbetween/).
