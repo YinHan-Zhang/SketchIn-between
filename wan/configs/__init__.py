@@ -6,9 +6,9 @@ import os
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
 
-from .wan_move_14B import wan_move_14B
+from .sketchinbetween_14B import sketchinbetween_14B
 
-WAN_CONFIGS = {"wan-move-i2v": wan_move_14B}
+SKETCHINBETWEEN_CONFIGS = {"sketchinbetween-i2v": sketchinbetween_14B}
 
 SIZE_CONFIGS = {
     "720*1280": (720, 1280),
@@ -25,4 +25,4 @@ MAX_AREA_CONFIGS = {
     "832*480": 832 * 480,
 }
 
-SUPPORTED_SIZES = {"wan-move-i2v": ("480*832", "832*480")}
+SUPPORTED_SIZES = {"sketchinbetween-i2v": ("480*832", "832*480")}

@@ -1,6 +1,6 @@
 # Adapted for standalone SketchInbetween inference.
-# Copyright 2024-2025 Wan-Move Training Module
-"""LoRA (Low-Rank Adaptation) implementation for Wan-Move model."""
+# Copyright 2024-2025 SketchInbetween Training Module
+"""LoRA (Low-Rank Adaptation) implementation for SketchInbetween."""
 
 import math
 from dataclasses import dataclass, field

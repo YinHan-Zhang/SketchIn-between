@@ -19,11 +19,15 @@ GUIDANCE = 3.0
 def load_models(base, weights):
     if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported():
         raise RuntimeError("Inference requires a BF16-capable CUDA GPU")
-    from wan.configs import WAN_CONFIGS
-    from wan.wan_move import WanMove
+    from wan.configs import SKETCHINBETWEEN_CONFIGS
+    from wan.sketchinbetween import SketchInbetween
 
     torch.cuda.set_device(0)
-    pipe = WanMove(config=WAN_CONFIGS["wan-move-i2v"], checkpoint_dir=str(base), device_id=0)
+    pipe = SketchInbetween(
+        config=SKETCHINBETWEEN_CONFIGS["sketchinbetween-i2v"],
+        checkpoint_dir=str(base),
+        device_id=0,
+    )
     pipe.model = attach_adapter(pipe.model, weights / "lora.pt")
     device = torch.device("cuda:0")
     return pipe, Tracker(load_predictor(weights / "traj.pt").to(device), device)

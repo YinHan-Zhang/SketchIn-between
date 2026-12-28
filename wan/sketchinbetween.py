@@ -1,4 +1,4 @@
-# Adapted from SketchTraj / SketchInbetween, Wan-Move and Wan for standalone inference.
+# Adapted for standalone SketchInbetween inference.
 # Copyright 2024-2025 The Alibaba Wan Team Authors. All rights reserved.
 import gc
 import logging
@@ -21,7 +21,7 @@ from .modules.vae import WanVAE
 from .utils.fm_solvers_unipc import FlowUniPCMultistepScheduler
 
 
-class WanMove:
+class SketchInbetween:
     def __init__(
         self,
         config,
@@ -30,7 +30,7 @@ class WanMove:
         t5_cpu=False,
         init_on_cpu=True,
     ):
-        """Initialize a single-device Wan-Move pipeline from local assets."""
+        """Initialize the single-device SketchInbetween pipeline from local assets."""
         self.device = torch.device(f"cuda:{device_id}")
         self.config = config
         self.use_usp = False
@@ -60,7 +60,7 @@ class WanMove:
             tokenizer_path=os.path.join(checkpoint_dir, config.clip_tokenizer),
         )
 
-        logging.info(f"Creating WanModel from {checkpoint_dir}")
+        logging.info(f"Creating the generation model from {checkpoint_dir}")
 
         with torch.device("cpu" if init_on_cpu else self.device):
             self.model = WanModel.from_pretrained(
