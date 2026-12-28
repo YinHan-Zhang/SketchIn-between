@@ -91,10 +91,3 @@ python infer.py \
 Add one or more intermediate observations with `--keyframe INDEX=PATH`. For example, `--keyframe 22=middle.png` uses `middle.png` at frame 22. Use `--attention sparse` to enable sparse attention, `--prompt "..."` to provide an optional motion description, or `--seed 123` to choose a different seed.
 
 Each run writes 46 PNGs to `result/frames/`, a 12 FPS `result/preview.mp4`, and a `result/run.json` record. Frames 0 and 45 are restored from the supplied endpoint images.
-
-
-## Project website
-
-The interactive project showcase is published at [yinhan-zhang.github.io/sketchinbetween](https://yinhan-zhang.github.io/sketchinbetween/). It includes scroll-controlled in-betweening, case browsing, method comparisons, and ablation studies. The arXiv paper link is reserved and will be added when available.
-
-The static site source is in the repository root. `.github/workflows/pages.yml` validates the media manifest and deploys the static page to GitHub Pages.
