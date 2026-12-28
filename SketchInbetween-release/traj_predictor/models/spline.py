@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Temporal basis functions for motion curves."""
 
 from __future__ import annotations

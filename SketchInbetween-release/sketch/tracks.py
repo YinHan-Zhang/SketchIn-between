@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Predict motion from the two endpoints."""
 
 import numpy as np

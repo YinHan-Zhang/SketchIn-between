@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 IMAGE_H: int = 480
 IMAGE_W: int = 832
 N_FRAMES: int = 49

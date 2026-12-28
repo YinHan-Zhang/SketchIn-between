@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 # Copied from https://github.com/huggingface/diffusers/blob/v0.31.0/src/diffusers/schedulers/scheduling_unipc_multistep.py
 
 # Copyright 2024-2025 The Alibaba Wan Team Authors. All rights reserved.

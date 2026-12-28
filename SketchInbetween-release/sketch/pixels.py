@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Convert RGB frames and prepare line-art prompts."""
 
 import numpy as np

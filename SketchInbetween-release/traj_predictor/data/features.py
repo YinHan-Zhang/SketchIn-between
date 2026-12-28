@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Online endpoint features for the trajectory predictor."""
 
 import numpy as np

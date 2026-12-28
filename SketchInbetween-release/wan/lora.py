@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 # Copyright 2024-2025 Wan-Move Training Module
 """LoRA (Low-Rank Adaptation) implementation for Wan-Move model."""
 

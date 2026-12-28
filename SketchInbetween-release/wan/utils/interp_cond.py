@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Build separate motion and clean-tail VAE inputs."""
 
 from __future__ import annotations

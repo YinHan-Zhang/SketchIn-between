@@ -1,8 +1,0 @@
-SketchInbetween inference
-
-Adapted from SketchTraj / SketchInbetween, Wan-Move and Wan.
-Local changes include standalone inference, optional intermediate observations,
-local asset verification and single-device loading.
-The sampling modules include adaptations from Hugging Face Diffusers.
-See the individual source headers for upstream credits and LICENSE for terms.
-External code and model weights remain subject to their respective licenses.

@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Extract local features and pool them over line-bounded regions."""
 
 from __future__ import annotations

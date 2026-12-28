@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Trajectory prediction with a sampled motion prior."""
 
 from __future__ import annotations

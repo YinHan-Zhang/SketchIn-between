@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Points use pixel coordinates (x, y). Array indexing uses (y, x)."""
 
 from __future__ import annotations

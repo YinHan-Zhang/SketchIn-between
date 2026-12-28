@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Triton block attention using online softmax.
 
 https://triton-lang.org/main/getting-started/tutorials/06-fused-attention.html

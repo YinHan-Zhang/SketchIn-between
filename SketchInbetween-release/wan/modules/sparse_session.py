@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """Request-scoped routing with explicit sampler step and CFG branch accounting."""
 
 import torch

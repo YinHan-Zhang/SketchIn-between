@@ -1,4 +1,4 @@
-# Adapted for standalone SketchInbetween inference. See NOTICE.
+# Adapted for standalone SketchInbetween inference.
 """DINOv2 region similarity fused with SuperGlue point correspondence votes."""
 
 from __future__ import annotations
