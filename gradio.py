@@ -198,6 +198,15 @@ def build_app(gr, runner):
                 type="pil", label="Last sketch · frame 45", elem_classes=["sketch-upload"]
             )
 
+        gr.Examples(
+            examples=[
+                [str(pair / "first.png"), str(pair / "last.png")]
+                for pair in sorted((ASSETS_DIR / "examples").glob("[0-9][0-9]"))
+            ],
+            inputs=[first_image, last_image],
+            cache_examples=False,
+        )
+
         gr.HTML(load_ui_fragment("keyframes-heading"))
         keyframe_components = []
         with gr.Accordion("Intermediate sketches · up to three", open=False, elem_id="keyframe-area"):
