@@ -9,6 +9,15 @@
 
 https://github.com/user-attachments/assets/1e6dc66b-d976-42f7-9fcc-8baa42f3fdfc
 
+## Out-of-domain evaluation
+
+Randomly select cases for evaluation
+
+
+https://github.com/user-attachments/assets/29165263-ed14-45b6-a9f5-a51e0858e1d5
+
+
+
 ## Framework
 
 <p align="center">
